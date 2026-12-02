@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>MSFS Cockpit Build | Dr Scott's Lab</title>
 <link rel="stylesheet" href="/lab/projects/project.css">
-<!-- When there's a hero photo, add: <style>body{background-image:url("images/hero.webp");}</style> -->
+<style>body{background-image:url("images/full/29.webp");}</style>
 </head>
 
 <body>
@@ -15,19 +15,156 @@
   <a href="/lab/projects/" class="back">← Back to Projects</a>
 
   <div class="hero">
-    <div class="hero-icon">✈️</div>
     <h1>MSFS Cockpit Build</h1>
-    <div class="subtitle">My home flight sim cockpit build for Microsoft Flight Simulator.</div>
+    <div class="subtitle">
+      A home-built cockpit for Microsoft Flight Simulator 2024, five years in the making: from a crappy little switch box to a full DIY instrument panel.
+    </div>
   </div>
 
   <div class="section">
     <h2>Overview</h2>
     <div class="panel">
-      <p>The full write-up for this build is coming soon: photos, how it works, parts and build notes.</p>
+      <p>
+        It all started out as a crappy little switch box on the desk, and it just kept growing.
+        From there I DIY'd a much bigger cockpit panel out of ply sheet, filled it with home-made switch panels,
+        and added a Stream Deck. Behind the panel, all the switches and electronics run through an Arduino Mega,
+        with MobiFlight linking everything into the sim.
+      </p>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>What's In It</h2>
+    <div class="feature-grid">
+      <div class="feature-card">
+        <h3>Yoke, Throttle &amp; Pedals</h3>
+        <p>Flight yoke, throttle quadrant and rudder pedals for proper hands-and-feet flying.</p>
+      </div>
+      <div class="feature-card">
+        <h3>DIY Ply Panel</h3>
+        <p>The cockpit panel is cut from ply sheet and built from scratch to hold everything.</p>
+      </div>
+      <div class="feature-card">
+        <h3>DIY Switch Panels</h3>
+        <p>Home-made panels for exterior lights, de-ice, magnetos, park brake and landing gear.</p>
+      </div>
+      <div class="feature-card">
+        <h3>Stream Deck</h3>
+        <p>A Stream Deck set into the panel for quick-access buttons.</p>
+      </div>
+      <div class="feature-card">
+        <h3>Arduino Mega + MobiFlight</h3>
+        <p>An Arduino Mega runs the switches and electronics, with MobiFlight linking it all to the sim.</p>
+      </div>
+      <div class="feature-card">
+        <h3>Triple Screens</h3>
+        <p>Three HP OMEN 27q monitors (27", 1440p, 144Hz) wrapped around the cockpit for the outside view.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>The PC (runs MSFS 2024)</h2>
+    <div class="feature-grid">
+      <div class="feature-card">
+        <h3>CPU</h3>
+        <p>Intel Core i7-14700</p>
+      </div>
+      <div class="feature-card">
+        <h3>Graphics</h3>
+        <p>NVIDIA GeForce RTX 4070 Ti SUPER</p>
+      </div>
+      <div class="feature-card">
+        <h3>Memory</h3>
+        <p>32 GB Corsair DDR5-6000</p>
+      </div>
+      <div class="feature-card">
+        <h3>Motherboard</h3>
+        <p>Gigabyte B760M AORUS ELITE AX</p>
+      </div>
+      <div class="feature-card">
+        <h3>Screens</h3>
+        <p>3 × HP OMEN 27q, 2560×1440 @ 144Hz</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>The Build, Over Time</h2>
+    <div class="note">Tap any photo to see it bigger.</div>
+  </div>
+
+  <div class="section">
+    <h2>2021 — Desk Pilot</h2>
+    <div class="panel"><p>Where it started: a yoke on the desk and a crappy little switch box, then a throttle stand and a set of rudder pedals.</p></div>
+    <div class="gallery">
+      <a href="images/full/01.webp" class="gallery-item"><img src="images/thumbs/01.webp" alt="Cockpit build, Feb 2021" loading="lazy"><span>Feb 2021</span></a>
+      <a href="images/full/02.webp" class="gallery-item"><img src="images/thumbs/02.webp" alt="Cockpit build, Mar 2021" loading="lazy"><span>Mar 2021</span></a>
+      <a href="images/full/03.webp" class="gallery-item"><img src="images/thumbs/03.webp" alt="Cockpit build, Jul 2021" loading="lazy"><span>Jul 2021</span></a>
+      <a href="images/full/04.webp" class="gallery-item"><img src="images/thumbs/04.webp" alt="Cockpit build, Jul 2021" loading="lazy"><span>Jul 2021</span></a>
+      <a href="images/full/05.webp" class="gallery-item"><img src="images/thumbs/05.webp" alt="Cockpit build, Aug 2021" loading="lazy"><span>Aug 2021</span></a>
+      <a href="images/full/06.webp" class="gallery-item"><img src="images/thumbs/06.webp" alt="Cockpit build, Sep 2021" loading="lazy"><span>Sep 2021</span></a>
+      <a href="images/full/07.webp" class="gallery-item"><img src="images/thumbs/07.webp" alt="Cockpit build, Sep 2021" loading="lazy"><span>Sep 2021</span></a>
+      <a href="images/full/08.webp" class="gallery-item"><img src="images/thumbs/08.webp" alt="Cockpit build, Sep 2021" loading="lazy"><span>Sep 2021</span></a>
+      <a href="images/full/09.webp" class="gallery-item"><img src="images/thumbs/09.webp" alt="Cockpit build, Oct 2021" loading="lazy"><span>Oct 2021</span></a>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>2022–2024 — Going Wide</h2>
+    <div class="panel"><p>The cockpit gets its own stand, the Arduino wiring starts to grow, and the view goes triple-screen.</p></div>
+    <div class="gallery">
+      <a href="images/full/10.webp" class="gallery-item"><img src="images/thumbs/10.webp" alt="Cockpit build, Oct 2022" loading="lazy"><span>Oct 2022</span></a>
+      <a href="images/full/11.webp" class="gallery-item"><img src="images/thumbs/11.webp" alt="Cockpit build, Feb 2023" loading="lazy"><span>Feb 2023</span></a>
+      <a href="images/full/12.webp" class="gallery-item"><img src="images/thumbs/12.webp" alt="Cockpit build, Oct 2023" loading="lazy"><span>Oct 2023</span></a>
+      <a href="images/full/13.webp" class="gallery-item"><img src="images/thumbs/13.webp" alt="Cockpit build, Jul 2024" loading="lazy"><span>Jul 2024</span></a>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>Late 2024 — The Plywood Panel</h2>
+    <div class="panel"><p>Time for a bigger cockpit panel, DIY'd from ply sheet, with home-made switch panels for lights, de-ice, magnetos, park brake and landing gear.</p></div>
+    <div class="gallery">
+      <a href="images/full/14.webp" class="gallery-item"><img src="images/thumbs/14.webp" alt="Cockpit build, Sep 2024" loading="lazy"><span>Sep 2024</span></a>
+      <a href="images/full/15.webp" class="gallery-item"><img src="images/thumbs/15.webp" alt="Cockpit build, Sep 2024" loading="lazy"><span>Sep 2024</span></a>
+      <a href="images/full/16.webp" class="gallery-item"><img src="images/thumbs/16.webp" alt="Cockpit build, Sep 2024" loading="lazy"><span>Sep 2024</span></a>
+      <a href="images/full/17.webp" class="gallery-item"><img src="images/thumbs/17.webp" alt="Cockpit build, Sep 2024" loading="lazy"><span>Sep 2024</span></a>
+      <a href="images/full/18.webp" class="gallery-item"><img src="images/thumbs/18.webp" alt="Cockpit build, Nov 2024" loading="lazy"><span>Nov 2024</span></a>
+      <a href="images/full/19.webp" class="gallery-item"><img src="images/thumbs/19.webp" alt="Cockpit build, Nov 2024" loading="lazy"><span>Nov 2024</span></a>
+      <a href="images/full/20.webp" class="gallery-item"><img src="images/thumbs/20.webp" alt="Cockpit build, Nov 2024" loading="lazy"><span>Nov 2024</span></a>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>Nov 2024 – Jul 2025 — Paint, Panels &amp; Wiring</h2>
+    <div class="panel"><p>The panel gets painted, the Stream Deck and displays go in, and a lot of Arduino Mega wiring happens behind the scenes.</p></div>
+    <div class="gallery">
+      <a href="images/full/21.webp" class="gallery-item"><img src="images/thumbs/21.webp" alt="Cockpit build, Nov 2024" loading="lazy"><span>Nov 2024</span></a>
+      <a href="images/full/22.webp" class="gallery-item"><img src="images/thumbs/22.webp" alt="Cockpit build, Nov 2024" loading="lazy"><span>Nov 2024</span></a>
+      <a href="images/full/23.webp" class="gallery-item"><img src="images/thumbs/23.webp" alt="Cockpit build, Nov 2024" loading="lazy"><span>Nov 2024</span></a>
+      <a href="images/full/24.webp" class="gallery-item"><img src="images/thumbs/24.webp" alt="Cockpit build, Nov 2024" loading="lazy"><span>Nov 2024</span></a>
+      <a href="images/full/25.webp" class="gallery-item"><img src="images/thumbs/25.webp" alt="Cockpit build, Nov 2024" loading="lazy"><span>Nov 2024</span></a>
+      <a href="images/full/26.webp" class="gallery-item"><img src="images/thumbs/26.webp" alt="Cockpit build, Dec 2024" loading="lazy"><span>Dec 2024</span></a>
+      <a href="images/full/27.webp" class="gallery-item"><img src="images/thumbs/27.webp" alt="Cockpit build, Dec 2024" loading="lazy"><span>Dec 2024</span></a>
+      <a href="images/full/28.webp" class="gallery-item"><img src="images/thumbs/28.webp" alt="Cockpit build, Jan 2025" loading="lazy"><span>Jan 2025</span></a>
+      <a href="images/full/29.webp" class="gallery-item"><img src="images/thumbs/29.webp" alt="Cockpit build, Jan 2025" loading="lazy"><span>Jan 2025</span></a>
+      <a href="images/full/30.webp" class="gallery-item"><img src="images/thumbs/30.webp" alt="Cockpit build, Jan 2025" loading="lazy"><span>Jan 2025</span></a>
+      <a href="images/full/31.webp" class="gallery-item"><img src="images/thumbs/31.webp" alt="Cockpit build, May 2025" loading="lazy"><span>May 2025</span></a>
+      <a href="images/full/32.webp" class="gallery-item"><img src="images/thumbs/32.webp" alt="Cockpit build, Jul 2025" loading="lazy"><span>Jul 2025</span></a>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>2026 — Where It's At</h2>
+    <div class="panel"><p>The current state of the cockpit, gauges and all.</p></div>
+    <div class="gallery">
+      <a href="images/full/33.webp" class="gallery-item"><img src="images/thumbs/33.webp" alt="Cockpit build, Apr 2026" loading="lazy"><span>Apr 2026</span></a>
+      <a href="images/full/34.webp" class="gallery-item"><img src="images/thumbs/34.webp" alt="Cockpit build, Apr 2026" loading="lazy"><span>Apr 2026</span></a>
     </div>
   </div>
 
 </div>
 
+<script src="/lab/projects/lightbox.js"></script>
 </body>
 </html>
